@@ -1,0 +1,1 @@
+This is a chotles selector project. The ideia here is the user takes a photo, create a closet, make classifications of the chotles properties and recomend combinations.
